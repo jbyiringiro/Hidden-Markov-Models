@@ -1,0 +1,5 @@
+State (Activity),Number of Samples,Sensitivity,Specificity,Overall Accuracy
+standing,18,0.778,1.0,0.951
+walking,22,0.818,0.967,0.927
+jumping,16,1.0,0.924,0.939
+still,26,1.0,0.982,0.988
